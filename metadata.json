@@ -1,0 +1,6 @@
+{
+  "name": "Global Weather Dashboard",
+  "description": "A modern, responsive weather dashboard featuring real-time data, 5-day forecasts, integrated maps, and detailed country analytics.",
+  "requestFramePermissions": ["geolocation"],
+  "majorCapabilities": []
+}
